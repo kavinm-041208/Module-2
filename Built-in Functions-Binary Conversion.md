@@ -16,5 +16,7 @@ print(b)
 ~~~
 
 ## Output
-
+~~~
+0b10000
+~~~
 ## Result
