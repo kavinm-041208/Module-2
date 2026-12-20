@@ -32,5 +32,10 @@ else:
     print("The number is not a palindrome")
 ~~~
 ## Output
+~~~
+Enter a number: 121
+The number is a palindrome
+
+~~~
 
 ## Result
