@@ -54,3 +54,6 @@ Enter number of rows: 5
 
 ## Result
 
+Thus, the Python program to generate Pascal's Triangle for the given number of rows was successfully executed, and the desired output was obtained
+
+
