@@ -39,3 +39,4 @@ The number is a palindrome
 ~~~
 
 ## Result
+Thus, the Python program to check whether a given number is a palindrome using a while loop was successfully executed, and the desired output was obtained.
