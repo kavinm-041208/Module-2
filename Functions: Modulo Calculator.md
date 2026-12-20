@@ -21,4 +21,11 @@ result(x, y)
 
 ## Output
 
+~~~
+17
+5
+2
+~~~
+
+
 ## Result
