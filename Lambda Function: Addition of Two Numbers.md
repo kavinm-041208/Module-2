@@ -27,3 +27,4 @@ Sum = 30
 ~~~
 
 ## Result
+Thus, the Python program to find the sum of two numbers using a lambda function was successfully executed, and the desired output was obtained.
