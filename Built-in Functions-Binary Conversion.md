@@ -20,3 +20,4 @@ print(b)
 0b10000
 ~~~
 ## Result
+Thus, the Python program to convert the number 16 into its binary representation using the built-in bin() function was written and executed successfully. The bin() function returns a string that starts with the prefix 0b, which indicates a binary number, followed by the binary digits 10000.
